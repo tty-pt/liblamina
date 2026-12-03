@@ -1,0 +1,27 @@
+/lib
+/man
+/src/*.o
+/src/*.o.d
+/tests/*.o
+/tests/test_core
+/tests/test_textures
+/tests/test_tilemaps
+/tests/test_cam_3d
+/tests/test_particle
+/tests/test_webgl
+/tests/test_mobile_input
+!/tests/*.c
+/build
+/examples/*
+!/examples/*.c
+*.swp
+
+# Local generated and backup files
+/repo-backup.bundle
+/all-tags.txt
+/all-releases.json
+/releases-after.json
+/remote-tags-after.txt
+/to-delete-*.txt
+/_tmp_*.txt
+/*.bundle

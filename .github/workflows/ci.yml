@@ -1,0 +1,24 @@
+name: ci
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  build:
+    uses: tty-pt/ci/.github/workflows/all-in-one.yml@main
+    with:
+      name: liblamina
+      publish_to: "deb,apk,rpm,pacman,brew,openbsd,winget,android-lib,ios-lib"
+      deps: "libstele,libcorm,libglfw3-dev,libpng-dev,libglew-dev,libxxhash-dev"
+      deps_apk: "libstele,libcorm,glfw-dev,libpng-dev,glew-dev,xxhash-dev"
+      deps_pacman: "libstele,libcorm,glfw,libpng,glew,xxhash"
+      deps_rpm: "libstele,libcorm,glfw-devel,libpng-devel,glew-devel,xxhash-devel"
+      deps_brew: "libstele,libcorm,glfw,libpng,xxhash"
+      deps_openbsd: "libstele,libcorm,glfw,png,glew,xxhash"
+      deps_winget: "mingw-w64-x86_64-cmake,mingw-w64-x86_64-libpng,mingw-w64-x86_64-glew,mingw-w64-x86_64-xxhash"
+      deps_winget_tty: "libstele,libcorm"
+      deps_android: "libstele,libcorm,xxhash,libpng"
+      deps_ios: "libstele,libcorm,xxhash,libpng"
+    secrets: inherit
