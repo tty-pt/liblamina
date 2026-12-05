@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.0.1] - 2026-12-05
+
+### Changed
+- feat(win64): add LAM_NO_CTOR guard and idempotent lam_static_init()
+
 ## [2.0.0] - 2026-12-04
 
 ### Added

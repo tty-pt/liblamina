@@ -1,6 +1,6 @@
 {
   "name": "@tty-pt/lamina",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "type": "module",
   "description": "Universal Node.js and Browser bindings for liblamina 2D/3D immediate-mode canvas and WebGL graphics engine",
   "main": "dist/index.js",
