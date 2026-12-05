@@ -150,8 +150,10 @@ png_construct(void) {
 	img_be_load("png", pngi_load, pngi_save);
 }
 
+#ifndef LAM_NO_CTOR
 __attribute__((constructor))
 static void
 construct(void) {
 	png_construct();
 }
+#endif

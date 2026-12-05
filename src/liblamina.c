@@ -346,13 +346,23 @@ void input_mobile_construct(void);
 #endif
 void img_construct(void);
 void png_construct(void);
+void jpeg_construct(void);
 void tile_construct(void);
 
+static int g_lam_constructed = 0;
+
+#ifndef LAM_NO_CTOR
 __attribute__((constructor))
-static void construct(void)
+static
+#endif
+void lam_static_init(void)
 {
+	if (g_lam_constructed)
+		return;
+	g_lam_constructed = 1;
 	img_construct();
 	png_construct();
+	jpeg_construct();
 	tile_construct();
 	img_load_all();
 	lam_width = 1024;

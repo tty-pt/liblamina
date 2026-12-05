@@ -162,8 +162,10 @@ tile_construct(void)
 	tm_hd = corm_open(NULL, NULL, CM_HNDL, cm_tm, 0xF, CM_AINDEX);
 }
 
+#ifndef LAM_NO_CTOR
 void __attribute__((constructor))
 constructor(void)
 {
 	tile_construct();
 }
+#endif

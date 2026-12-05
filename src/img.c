@@ -60,11 +60,13 @@ void img_be_load(char *ext,
 	corm_put(img_be_hd, ext, &img_be);
 }
 
+#ifndef LAM_NO_CTOR
 __attribute__((constructor))
 static void
 construct(void) {
 	img_construct();
 }
+#endif
 
 void img_load_all(void)
 {

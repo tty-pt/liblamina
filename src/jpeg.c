@@ -620,8 +620,10 @@ void jpeg_construct(void)
 	img_be_load("JPG",  jpegi_load, jpegi_save);
 }
 
+#ifndef LAM_NO_CTOR
 __attribute__((constructor))
 static void construct(void)
 {
 	jpeg_construct();
 }
+#endif
